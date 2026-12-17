@@ -1,0 +1,12 @@
+***********************************
+Processor: m5
+Brand: Mac 
+Stoarge: 2tb
+Screen 23.5inch
+***********************************
+***********************************
+Processor: intel
+Brand: Acer gaming
+Stoarge: 1tb
+Screen 21.5inch
+***********************************
