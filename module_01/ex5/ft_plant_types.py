@@ -16,7 +16,7 @@ class Flower(Plant):
 
     def bloom(self) -> None:
         self.is_blooming = True
-        print(f"{self.name} is blooming beautifully!")
+        self.show()
 
     def show(self) -> None:
         super().show()
